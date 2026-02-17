@@ -1,0 +1,383 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: work-sans, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    align-items: center;
+    background-color: #fff;
+    box-shadow: 0px 5px 15px 0px rgba(0,0,0,0.1);
+}
+
+.logo{
+     width: 450px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.logo h2{
+    font-size: 45px;
+    font-weight: 700;
+    color: #0B0223;
+}
+.logo h2 > span{
+    color: #FF42A5;
+}
+
+.menu-item{
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-item ul{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+.menu-item li{
+    list-style: none;
+   
+}
+.menu-item li a{
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 500;
+        color: #3C354F;
+}  
+
+button{
+    padding: 15px;
+    border: 0;
+    border-radius: 5px;
+}
+
+button a{
+       text-decoration: none;
+        font-size: 18px;
+        font-weight: 500;
+        color: #3C354F;
+}
+
+.fa-youtube{
+    color: #F61C0D;
+    font-size: 22px;
+    margin: 0 7px;
+    cursor: pointer;
+}
+.fa-tiktok{
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+/* banner style */
+.banner-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.banner-content{
+    width: 50%;
+}
+
+.banner-content h3{
+    font-size: 45px;
+    font-weight: 600px;
+    color: #0B0223;
+
+}
+
+.banner-content h1{
+    font-size: 95px;
+    text-transform: uppercase;
+    font-weight: 900px;
+    color: #F948B2;
+}
+
+.banner-content ul{
+    margin: 18px 0 40px 0;
+   
+}
+.banner-content li{
+     list-style: none;
+    font-size: 20px;
+    font-weight: 500px;
+    color: #534C64;
+    line-height: 1.5;
+}
+
+.btn-1, .btn-2{
+color: #fff;
+font-size: 20px;
+font-weight: 600px;
+padding: 20px 40px;
+border: none;
+border-radius: 45px;
+background-color: #FF42A5;
+cursor: pointer;
+}
+
+.btn-2{
+    background-color: #4EC5F7;
+    margin-left: 24px;
+}
+
+.banner-img{
+    width: 50%;
+}
+
+.banner-img img{
+    width: 100%;
+}
+
+
+
+/* ____ Main Style Start____ */
+/* ------ Funny Video- Style Start ------ */
+main{
+    margin: 0 50px;
+    max-width: 1200px;
+}
+
+.funny-video-container{
+    
+    margin: 60px 0;
+}
+
+.video-title{
+    text-align: center;
+}
+.video-title h2{
+    font-size: 45px;
+    font-weight: 600px;
+    color: #0B0223;
+}
+
+.video-title h2 > span{
+    color: #F948B2;
+}
+
+.video-title p {
+    font-size: 18px;
+    color: #534C64;
+    margin: 20px 0 50px 0;
+
+}
+
+.funny-video{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.video-card{
+    width: 300px;
+}
+.video-card p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #534C64;
+    margin-top: 20px;
+}
+.video-card img{
+    width: 100%;
+}
+
+.watch-icon{
+    position: relative;
+}
+
+.play-btn{
+    color: #fff;
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    opacity: 0;
+
+}
+.play-btn i{
+    font-size: 30px;
+    margin-left: -10px;
+    color: #0B0223;
+}
+
+.play-btn p{
+    color: #51223a;
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: -50px;
+    margin-top: 8px;
+}
+
+.watch-icon:hover .play-btn{
+    opacity: 1;
+    cursor: pointer;
+}
+
+.watch-icon:hover img{
+    opacity: 0.6;
+    cursor: pointer;
+}
+
+
+.online-games-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px auto;
+}
+
+.games-img img{
+    width: 100%;
+}
+.small-img{
+    position: relative;
+}
+
+.small-img img{
+    position: absolute;
+    width: 50%;
+    bottom: -100px;
+    left: 400px;
+}
+
+.games-content{
+    width: 50%;
+    margin-left: 200px;
+}
+.games-content h2{
+    width: 425px;
+    font-size: 45px;
+    font-weight: 700;
+    color: #0B0223;
+}
+.games-content span{
+    color: #8658f184;
+}
+.games-content p{
+    width: 485px;
+    font-size: 18px;
+    font-weight: 400;
+    color: #534C64;
+    line-height: 30px;
+    margin-top: 25px;
+}
+
+.games-category-container{
+    padding: 200px 0;
+}
+
+.games-item{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+
+}
+.games-item img{
+    width: 40px;
+}
+.games-item button{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 210px;
+    padding: 10px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #fff;
+    border: 1px solid #fff;
+    cursor: pointer;
+}
+.games-item button:hover{
+     border: 1px solid #FF42A5;
+     color: #FF42A5;
+     background-color: #ffffff;
+}
+
+
+/* ----- Footer style Start ----- */
+.footer{
+    padding: 60px 50px;
+    background-color: #0B0223;
+    text-align: center;
+}
+.footer-logo{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.footer-logo h2{
+    font-size: 2.7rem;
+    font-weight: 700;
+    color: #FFF;
+}
+.footer-logo h2 > span{
+    color: #FF42A5;
+}
+
+.footer-menu ul, .footer-icon ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+}
+.footer-menu li, .footer-icon li{
+    list-style: none;
+}
+.footer-menu li a, .footer-icon a i{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+}
+.footer-category ul{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+.footer-category li{
+    list-style: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: #b59aa8;
+}
+.footer-name p{
+    font-size: 16px;
+    font-weight: 500;
+    color: #b59aa8;
+    margin-top: -10px;
+}
+
+/* Footer style End */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
